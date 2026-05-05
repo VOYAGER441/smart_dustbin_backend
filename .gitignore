@@ -1,0 +1,15 @@
+node_modules
+
+.env
+logs
+# Added by code-review-graph
+.code-review-graph/
+
+dist
+build
+.claude
+.cursor
+
+.cursorrules
+
+AGENTS.md
